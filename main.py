@@ -7,4 +7,4 @@ Safety: patch-test a drop on the inner elbow and wait 24 hours; do not use on br
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT)
+    f.write(TEXT.strip())
