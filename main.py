@@ -1,9 +1,9 @@
 import os
 
-TEXT = """Black Opium-inspired coffee-vanilla perfume, 10 g batch (original kitchen formula, not the proprietary recipe):
-Coffee absolute 1.2 g, vanilla absolute 1.8 g, patchouli oil 0.5 g, cedarwood oil 0.7 g, jasmine absolute 0.8 g, orange blossom absolute 0.6 g, pink pepper oil 0.2 g, pear accord 0.4 g, perfumer's alcohol 3.8 g.
-Mix base first (patchouli, cedar, vanilla, coffee), rest 10 minutes, add jasmine and orange blossom, then pear and pink pepper, top with alcohol and swirl gently. Seal in dark glass, macerate 14 days shaking daily, chill overnight, filter through a coffee filter into a spray bottle.
-Safety: patch-test a drop on the inner elbow and wait 24 hours; do not use on broken skin, keep away from eyes and flames, and stop if it itches or reddens."""
+TEXT = """Midnight Coffee-Vanilla, a 10 g kitchen perfume inspired by Black Opium's mood (original formula, not the proprietary recipe):
+Top: pink pepper oil 0.2 g, pear accord 0.4 g. Heart: jasmine absolute 0.8 g, orange blossom absolute 0.6 g. Base: coffee absolute 1.4 g, vanilla absolute 1.9 g, patchouli oil 0.5 g, cedarwood oil 0.6 g. Perfumer's alcohol 3.6 g.
+Blend base in dark glass, rest 10 minutes; add heart, then top; top up with alcohol, swirl, seal. Macerate 14 days in the dark, shaking daily; chill overnight, coffee-filter into a spray bottle. Wear: one spray on pulse points, coffee first, vanilla like warm skin after.
+Safety: patch-test inner elbow 24 hours; avoid broken skin, eyes and flames; stop if it itches or reddens; keep from children."""
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
